@@ -172,7 +172,7 @@ The original historical previews remain in the parent screenshots folder.
 ## Author
 
 **Yomna Alhejaili**  
-Junior Data & Business Intelligence Analyst  
+Data Analytics · Business Intelligence · Applied AI  
 Power BI · SQL · Python · Reporting · Performance · Operations Analytics
 
 - [LinkedIn](https://www.linkedin.com/in/yomna-alhejaili-0b3991216)
